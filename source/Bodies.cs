@@ -512,8 +512,8 @@ public sealed partial class Plugin {
     ///            if(code >= 101 && code <= 1899) return code / 100 is 11 or 12;
     ///            return human->Customize.Race == 3;
             return false;
-            }
-        }
+    ///        }
+    ///    }
         return character->DrawData.CustomizeData.Race == 3;
     }
 }
