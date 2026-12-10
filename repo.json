@@ -25,9 +25,9 @@
     "RepoUrl": "https://github.com/susieqt/SlappyGrabby",
     "TestingAssemblyVersion": "0.1.811",
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/susieqt/SlappyGrabby/releases/download/latest/latest.zip",
-    "DownloadLinkTesting": "https://github.com/susieqt/SlappyGrabby/releases/download/latest/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/susieqt/SlappyGrabby/releases/download/latest/latest.zip",
+    "DownloadLinkInstall": "https://github.com/susieqt/SlappyGrabby/releases/download/test/latest.zip",
+    "DownloadLinkTesting": "https://github.com/susieqt/SlappyGrabby/releases/download/test/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/susieqt/SlappyGrabby/releases/download/test/latest.zip",
     "LastUpdate": 1796817390,
     "DownloadCount": 8249
   }
